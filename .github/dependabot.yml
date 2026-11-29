@@ -40,3 +40,7 @@ updates:
       default-days: 7
       include:
         - "*"
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"
