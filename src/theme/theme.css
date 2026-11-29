@@ -497,10 +497,6 @@ button:disabled {
   font-size: 16px;
 }
 
-.audit-form input:focus {
-  outline: 0;
-}
-
 .form-help {
   margin: 10px auto 0;
   color: var(--color-text-muted);
@@ -571,23 +567,6 @@ button:disabled {
   color: var(--color-text-secondary);
   font-size: 12px;
   font-weight: 700;
-}
-
-.fixture-button:hover,
-.option-button:hover,
-.tab-button:hover,
-.filter-controls button:hover {
-  border-color: var(--color-terracotta);
-  color: var(--color-cedar);
-}
-
-.fixture-button[aria-pressed="true"],
-.option-button[aria-pressed="true"],
-.filter-controls button[aria-pressed="true"],
-.tab-button[aria-selected="true"] {
-  border-color: var(--color-cedar);
-  background: var(--color-cedar);
-  color: var(--color-cream);
 }
 
 .evidence-toggle {
@@ -856,6 +835,27 @@ button:disabled {
   border-radius: var(--radius-md);
   background: var(--color-surface);
   box-shadow: var(--shadow-sm);
+}
+
+.audit-form input:focus {
+  outline: 0;
+}
+
+.fixture-button:hover,
+.option-button:hover,
+.tab-button:hover,
+.filter-controls button:hover {
+  border-color: var(--color-terracotta);
+  color: var(--color-cedar);
+}
+
+.fixture-button[aria-pressed="true"],
+.option-button[aria-pressed="true"],
+.filter-controls button[aria-pressed="true"],
+.tab-button[aria-selected="true"] {
+  border-color: var(--color-cedar);
+  background: var(--color-cedar);
+  color: var(--color-cream);
 }
 
 .check-summary {
